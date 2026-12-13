@@ -1,0 +1,16 @@
+{
+  "title": "Epical Drums 05",
+  "artist": "Grigoriy Nuzhny",
+  "bpm": null,
+  "grid_start_s": null,
+  "tags": "Cinematic",
+  "license": "https://mixkit.co/license/modal/musicFree/",
+  "audio": {
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 102.4,
+  "sha256": "bb2ba182bcf8ac8a115290668414a6baf33644e89c6f88d232d0896cb3eb34b3",
+  "catalogue": "https://mixkit.co/free-stock-music/tag/cinematic/"
+}

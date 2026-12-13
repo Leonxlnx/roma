@@ -1,0 +1,15 @@
+{
+  "title": "Wind in the top of the mountain",
+  "role": "ambience",
+  "align_ms": null,
+  "license": "https://mixkit.co/license/modal/sfxFree/",
+  "page": "https://mixkit.co/free-sound-effects/wind/",
+  "audio": {
+    "codec_name": "pcm_s24le",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 31.802993,
+  "sha256": "88629477722486d592d33b865e764b9d62782a22754dc834d375d32501804816",
+  "catalogue": "https://mixkit.co/free-sound-effects/wind/"
+}

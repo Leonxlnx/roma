@@ -1,0 +1,744 @@
+{
+  "source": "Mixkit",
+  "timebase_fps": 40,
+  "seconds": 40,
+  "source_metadata": {
+    "680": {
+      "title": "Epical Drums 05",
+      "artist": "Grigoriy Nuzhny",
+      "bpm": null,
+      "grid_start_s": null,
+      "tags": "Cinematic",
+      "license": "https://mixkit.co/license/modal/musicFree/",
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 102.4,
+      "sha256": "bb2ba182bcf8ac8a115290668414a6baf33644e89c6f88d232d0896cb3eb34b3",
+      "catalogue": "https://mixkit.co/free-stock-music/tag/cinematic/"
+    },
+    "1267": {
+      "title": "Wind in the top of the mountain",
+      "role": "ambience",
+      "align_ms": null,
+      "license": "https://mixkit.co/license/modal/sfxFree/",
+      "page": "https://mixkit.co/free-sound-effects/wind/",
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 31.802993,
+      "sha256": "88629477722486d592d33b865e764b9d62782a22754dc834d375d32501804816",
+      "catalogue": "https://mixkit.co/free-sound-effects/wind/"
+    },
+    "364": {
+      "title": "Big crowd talking loop",
+      "role": "ambience",
+      "align_ms": null,
+      "license": "https://mixkit.co/license/modal/sfxFree/",
+      "page": "https://mixkit.co/free-sound-effects/crowd/",
+      "audio": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 59.743311,
+      "sha256": "54669eec2b4b4fd4f2f7dd1e8f7a47c8498111801aaa07d6c109b0e707449906",
+      "catalogue": "https://mixkit.co/free-sound-effects/crowd/"
+    },
+    "2432": {
+      "title": "Bird singing and flapping wings",
+      "role": "ambience",
+      "align_ms": null,
+      "license": "https://mixkit.co/license/modal/sfxFree/",
+      "page": "https://mixkit.co/free-sound-effects/bird/",
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 3.665986,
+      "sha256": "a0aa022b11c1ef53d080a2872cb3cb31227781f2bae521b23c2d41d5ca433c40",
+      "catalogue": "https://mixkit.co/free-sound-effects/bird/"
+    },
+    "1471": {
+      "title": "Cinematic wind swoosh",
+      "role": "air",
+      "align_ms": 430,
+      "license": "https://mixkit.co/license/modal/sfxFree/",
+      "page": "https://mixkit.co/free-sound-effects/swoosh/",
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 1.451995,
+      "sha256": "4b1372bb5caf024d854a657a23d6c55a0bf18b408785190acd937858cc3bd5bf",
+      "catalogue": "https://mixkit.co/free-sound-effects/swoosh/"
+    },
+    "1486": {
+      "title": "Cinematic tunnel reverb woosh",
+      "role": "air",
+      "align_ms": 1040,
+      "license": "https://mixkit.co/license/modal/sfxFree/",
+      "page": "https://mixkit.co/free-sound-effects/swoosh/",
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 6.746984,
+      "sha256": "0c5943e1f934e51d6d40f62ce6448f38be1cbaada103fe6e4ce95c82b660733b",
+      "catalogue": "https://mixkit.co/free-sound-effects/swoosh/"
+    },
+    "3022": {
+      "title": "Stadium joy shouting crowd",
+      "role": "ambience",
+      "align_ms": null,
+      "license": "https://mixkit.co/license/modal/sfxFree/",
+      "page": "https://mixkit.co/free-sound-effects/crowd/",
+      "audio": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 15.766689,
+      "sha256": "f289617541c8ba4027345a3b30a277f4be42bb036135847b1e1076ddc981f27c",
+      "catalogue": "https://mixkit.co/free-sound-effects/crowd/"
+    },
+    "462": {
+      "title": "Huge crowd cheering victory",
+      "role": "ambience",
+      "align_ms": null,
+      "license": "https://mixkit.co/license/modal/sfxFree/",
+      "page": "https://mixkit.co/free-sound-effects/crowd/",
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 10.059002,
+      "sha256": "f3866de3c920f3c9dd169dc12bd683c69075046822fe3d1f226786824cdfc36e",
+      "catalogue": "https://mixkit.co/free-sound-effects/crowd/"
+    }
+  },
+  "cues": [
+    {
+      "recording": "680",
+      "description": "Epical Drums 05. Continuous excerpt, with a slight high-frequency roll-off inside the passage.",
+      "start_s": 0.0,
+      "end_s": 40.0,
+      "first_picture_frame": 1,
+      "source_in_s": 54.4,
+      "source_out_s": 94.4,
+      "playback_speed": 1.0,
+      "gain_db": [
+        [
+          0,
+          0.1
+        ],
+        [
+          5.4,
+          0.08
+        ],
+        [
+          7.85,
+          0
+        ],
+        [
+          8.21,
+          -1.7
+        ],
+        [
+          9.15,
+          -3.45
+        ],
+        [
+          9.96,
+          -2.36
+        ],
+        [
+          10.68,
+          -1.1
+        ],
+        [
+          11.18,
+          0.12
+        ],
+        [
+          11.52,
+          -0.23
+        ],
+        [
+          16.4,
+          -0.01
+        ],
+        [
+          17.65,
+          -0.19
+        ],
+        [
+          20.55,
+          -0.14
+        ],
+        [
+          20.8,
+          0.0
+        ],
+        [
+          23.74,
+          0
+        ],
+        [
+          24.01,
+          -0.43
+        ],
+        [
+          24.47,
+          0
+        ],
+        [
+          26.1,
+          0.15
+        ],
+        [
+          30.0,
+          0.32
+        ],
+        [
+          35.2,
+          0.26
+        ],
+        [
+          36.65,
+          0
+        ],
+        [
+          39.88,
+          0
+        ]
+      ]
+    },
+    {
+      "recording": "1267",
+      "description": "Air over the tiled roofs",
+      "start_s": 0.0,
+      "end_s": 8.37,
+      "first_picture_frame": 1,
+      "source_in_s": 6.7,
+      "source_out_s": 14.4004,
+      "playback_speed": 0.92,
+      "gain_db": [
+        [
+          0,
+          -18.75
+        ],
+        [
+          2.9,
+          -16.2
+        ],
+        [
+          4.97,
+          -20.3
+        ],
+        [
+          7.89,
+          -21.6
+        ],
+        [
+          8.32,
+          -38
+        ]
+      ]
+    },
+    {
+      "recording": "364",
+      "description": "Street murmur rising as the arches approach",
+      "start_s": 0.0,
+      "end_s": 8.52,
+      "first_picture_frame": 1,
+      "source_in_s": 25.7,
+      "source_out_s": 33.6236,
+      "playback_speed": 0.93,
+      "gain_db": [
+        [
+          0,
+          -18.25
+        ],
+        [
+          3.72,
+          -15.6
+        ],
+        [
+          5.2,
+          -11.2
+        ],
+        [
+          7.53,
+          -10.4
+        ],
+        [
+          8.24,
+          -27.5
+        ]
+      ]
+    },
+    {
+      "recording": "2432",
+      "description": "First flock across the plaza",
+      "start_s": 0.084,
+      "end_s": 2.864,
+      "first_picture_frame": 4,
+      "source_in_s": 0.0,
+      "source_out_s": 2.78,
+      "playback_speed": 1.0,
+      "gain_db": 8.35
+    },
+    {
+      "recording": "1471",
+      "description": "Air past the travertine",
+      "start_s": 4.284,
+      "end_s": 5.904,
+      "first_picture_frame": 172,
+      "source_in_s": 0.0,
+      "source_out_s": 1.3527,
+      "playback_speed": 0.835,
+      "gain_db": -14.5
+    },
+    {
+      "recording": "2432",
+      "description": "Flutter above the right arcade",
+      "start_s": 5.114,
+      "end_s": 6.551,
+      "first_picture_frame": 205,
+      "source_in_s": 0.144,
+      "source_out_s": 1.364013,
+      "playback_speed": 0.849,
+      "gain_db": 12.15
+    },
+    {
+      "recording": "1486",
+      "description": "Low arcade return receding down the passage",
+      "start_s": 7.399,
+      "end_s": 12.829,
+      "first_picture_frame": 296,
+      "source_in_s": 0.0,
+      "source_out_s": 5.6472,
+      "playback_speed": 1.04,
+      "gain_db": [
+        [
+          7.4,
+          -16.7
+        ],
+        [
+          8.45,
+          -17.5
+        ],
+        [
+          9.68,
+          -21.3
+        ],
+        [
+          11.15,
+          -31.6
+        ]
+      ]
+    },
+    {
+      "recording": "364",
+      "description": "Voices behind stone and under the vault",
+      "start_s": 7.806,
+      "end_s": 14.336,
+      "first_picture_frame": 313,
+      "source_in_s": 12.44,
+      "source_out_s": 18.97,
+      "playback_speed": 1.0,
+      "gain_db": [
+        [
+          7.81,
+          -21.6
+        ],
+        [
+          9.06,
+          -17.8
+        ],
+        [
+          10.35,
+          -13.7
+        ],
+        [
+          11.11,
+          -9.6
+        ],
+        [
+          11.92,
+          -16.8
+        ],
+        [
+          14.22,
+          -30.1
+        ]
+      ]
+    },
+    {
+      "recording": "3022",
+      "description": "Arena chant heard through the opening",
+      "start_s": 8.35,
+      "end_s": 14.17,
+      "first_picture_frame": 335,
+      "source_in_s": 0.181,
+      "source_out_s": 5.29678,
+      "playback_speed": 0.879,
+      "gain_db": [
+        [
+          8.46,
+          -30.5
+        ],
+        [
+          10.583,
+          -18.8
+        ],
+        [
+          11.13,
+          -13.9
+        ],
+        [
+          12.32,
+          -17.2
+        ],
+        [
+          13.85,
+          -23.9
+        ]
+      ]
+    },
+    {
+      "recording": "462",
+      "description": "Arena roar opening on the first brass hit",
+      "start_s": 10.539,
+      "end_s": 19.639,
+      "first_picture_frame": 422,
+      "source_in_s": 0.0,
+      "source_out_s": 8.4175,
+      "playback_speed": 0.925,
+      "gain_db": [
+        [
+          10.573,
+          -22.2
+        ],
+        [
+          11.37,
+          -16.9
+        ],
+        [
+          11.8,
+          -15.3
+        ],
+        [
+          12.66,
+          -17.1
+        ],
+        [
+          14.44,
+          -20.9
+        ],
+        [
+          16.71,
+          -22.69
+        ],
+        [
+          17.69,
+          -26.2
+        ],
+        [
+          19.25,
+          -31.2
+        ]
+      ]
+    },
+    {
+      "recording": "364",
+      "description": "Lower audience and the turn over the sand",
+      "start_s": 10.83,
+      "end_s": 26.71,
+      "first_picture_frame": 434,
+      "source_in_s": 39.14,
+      "source_out_s": 53.79724,
+      "playback_speed": 0.923,
+      "gain_db": [
+        [
+          10.83,
+          -23
+        ],
+        [
+          11.55,
+          -13
+        ],
+        [
+          13.04,
+          -14.2
+        ],
+        [
+          17.33,
+          -12.1
+        ],
+        [
+          17.84,
+          -17.25
+        ],
+        [
+          20.54,
+          -18.15
+        ],
+        [
+          21.05,
+          -14.32
+        ],
+        [
+          25.41,
+          -14.3
+        ],
+        [
+          26.53,
+          -32.8
+        ]
+      ]
+    },
+    {
+      "recording": "3022",
+      "description": "Three rises from the seated crowd",
+      "start_s": 14.55,
+      "end_s": 27.06,
+      "first_picture_frame": 583,
+      "source_in_s": 0.007,
+      "source_out_s": 10.015,
+      "playback_speed": 0.8,
+      "gain_db": [
+        [
+          14.55,
+          -23.5
+        ],
+        [
+          16.7,
+          -16.3
+        ],
+        [
+          17.61,
+          -18.29
+        ],
+        [
+          19.92,
+          -20.1
+        ],
+        [
+          20.85,
+          -13.1
+        ],
+        [
+          21.84,
+          -12.86
+        ],
+        [
+          22.91,
+          -14.6
+        ],
+        [
+          24.37,
+          -13.6
+        ],
+        [
+          25.41,
+          -14.34
+        ],
+        [
+          25.93,
+          -26.97
+        ]
+      ]
+    },
+    {
+      "recording": "1471",
+      "description": "The standard enters the foreground",
+      "start_s": 16.983,
+      "end_s": 18.863,
+      "first_picture_frame": 680,
+      "source_in_s": 0.0,
+      "source_out_s": 1.27088,
+      "playback_speed": 0.676,
+      "gain_db": -16.87
+    },
+    {
+      "recording": "1267",
+      "description": "Wind in the suspended banner",
+      "start_s": 17.27,
+      "end_s": 21.162,
+      "first_picture_frame": 691,
+      "source_in_s": 1.533,
+      "source_out_s": 5.977664,
+      "playback_speed": 1.142,
+      "gain_db": [
+        [
+          17.27,
+          -24.3
+        ],
+        [
+          17.74,
+          -16.32
+        ],
+        [
+          19.91,
+          -19.05
+        ],
+        [
+          20.57,
+          -16.5
+        ],
+        [
+          21.1,
+          -28
+        ]
+      ]
+    },
+    {
+      "recording": "1471",
+      "description": "Crane past the awning",
+      "start_s": 24.956,
+      "end_s": 27.096,
+      "first_picture_frame": 999,
+      "source_in_s": 0.0,
+      "source_out_s": 1.33322,
+      "playback_speed": 0.623,
+      "gain_db": -13.87
+    },
+    {
+      "recording": "1267",
+      "description": "Air above linen, then the pull away",
+      "start_s": 25.189,
+      "end_s": 40.0,
+      "first_picture_frame": 1008,
+      "source_in_s": 12.331,
+      "source_out_s": 25.127704,
+      "playback_speed": 0.864,
+      "gain_db": [
+        [
+          25.19,
+          -27.8
+        ],
+        [
+          26.13,
+          -16.13
+        ],
+        [
+          27.36,
+          -15.89
+        ],
+        [
+          30.17,
+          -19.46
+        ],
+        [
+          31.7,
+          -15.86
+        ],
+        [
+          34.59,
+          -19.01
+        ],
+        [
+          36.71,
+          -21.2
+        ],
+        [
+          38.17,
+          -24.3
+        ],
+        [
+          39.99,
+          -34.2
+        ]
+      ]
+    },
+    {
+      "recording": "462",
+      "description": "Cheering behind the awning",
+      "start_s": 25.378,
+      "end_s": 35.163,
+      "first_picture_frame": 1016,
+      "source_in_s": 1.45,
+      "source_out_s": 9.209505,
+      "playback_speed": 0.793,
+      "gain_db": [
+        [
+          25.378,
+          -23.4
+        ],
+        [
+          27.39,
+          -24.6
+        ],
+        [
+          29.51,
+          -21.89
+        ],
+        [
+          31.96,
+          -25.34
+        ],
+        [
+          34.98,
+          -30.39
+        ]
+      ]
+    },
+    {
+      "recording": "2432",
+      "description": "Distant bird over the perimeter",
+      "start_s": 26.115,
+      "end_s": 27.13,
+      "first_picture_frame": 1045,
+      "source_in_s": 2.455,
+      "source_out_s": 3.558305,
+      "playback_speed": 1.087,
+      "gain_db": -3.22
+    },
+    {
+      "recording": "364",
+      "description": "Valley murmur returns under the last drum decay",
+      "start_s": 30.344,
+      "end_s": 39.98,
+      "first_picture_frame": 1214,
+      "source_in_s": 19.5,
+      "source_out_s": 27.59424,
+      "playback_speed": 0.84,
+      "gain_db": [
+        [
+          30.35,
+          -21.5
+        ],
+        [
+          33.85,
+          -23.67
+        ],
+        [
+          35.57,
+          -21.7
+        ],
+        [
+          37.511,
+          -23.7
+        ],
+        [
+          38.84,
+          -29.68
+        ],
+        [
+          39.96,
+          -42.8
+        ]
+      ]
+    }
+  ]
+}

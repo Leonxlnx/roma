@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Roma · The Flavian Amphitheatre</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#f7ecd5;--mute:#bdaf9c;--gold:#edbd78;--line:#423832}
+body{margin:0;background:#110f0e;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{width:min(94%,1500px,142vh);margin:auto;padding:clamp(16px,3.8vh,44px) 0}
+header,footer,.actions,.title,.notes{display:flex;align-items:center;gap:1em}
+header,footer{justify-content:space-between}
+header{margin-bottom:clamp(16px,2.6vh,36px)}
+h1{font:400 clamp(24px,3vw,44px)/1 Georgia,serif;letter-spacing:.15em;margin:0}
+.title span{border-left:1px solid var(--line);padding-left:1.33em;letter-spacing:.01em;color:var(--mute)}
+.actions{font-size:.87rem;font-weight:550;gap:1.5em}
+a{color:inherit;text-underline-offset:.32em;text-decoration-color:#8b7b63}
+a:hover,a:focus-visible{color:var(--gold);text-decoration-color:var(--gold)}
+.main{color:#1b1411;background:#f4dfbb;border-radius:4px;padding:.82em 1.28em;display:inline-flex;align-items:center;gap:.65em;text-decoration:none}
+.main:hover,.main:focus-visible{color:#000;background:#ffeac4}
+svg{width:1.2em;height:1.2em;stroke:currentColor;fill:none;stroke-width:1.7}
+video{display:block;width:100%;aspect-ratio:16/9;background:#080706;object-fit:contain}
+video::cue{color:ivory;background-color:#120d0799}
+footer{padding:1.1em 0;gap:.35em;color:var(--mute);font-variant-numeric:tabular-nums;font-size:.857rem}
+footer strong{font-weight:500;color:var(--ink)}
+nav{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5px}
+button{color:var(--mute);border:0;padding:0;cursor:pointer;background:transparent;text-align:left;}
+button span{display:block;padding:.63em 0 0;font:500 12px/1 system-ui,sans-serif}
+button b{display:block;width:100%;aspect-ratio:16/9;background-image:url('Scenes.jpg');background-size:300% 300%;position:relative;opacity:.67}
+button b:after{content:'';position:absolute;inset:auto 0 0;height:3px;background:var(--gold);transform-origin:left;transform:scaleX(var(--pct,0))}
+button[aria-current=true],button:hover,button:focus-visible{color:var(--gold)}
+button[aria-current=true] b,button:hover b,button:focus-visible b{opacity:1}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+details{margin-top:2em;padding:1.1em 0;border-top:1px solid var(--line);font-size:.86rem;color:var(--mute)}
+summary{cursor:pointer;width:fit-content;color:var(--ink)}
+p{max-width:76ch}
+.slider{position:relative;display:block;margin-top:1.15em;overflow:hidden;--split:42%;aspect-ratio:16/9}
+.slider img{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;pointer-events:none}
+.slider .clay{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.slider i{position:absolute;inset:0 auto 0 var(--split);background:#fffadc;box-shadow:0 0 10px #0006;width:2px;pointer-events:none}
+.slider i:after{content:'‹  ›';position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);white-space:pre;text-align:center;width:34px;background:#fffadc;color:#191510;border-radius:20px;box-shadow:0 1px 5px #0005;font:500 19px/34px Georgia,serif}
+.slider input{margin:0;cursor:ew-resize;opacity:0;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.slider:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+.key{display:flex;justify-content:space-between;margin-top:.85em;color:var(--ink)}
+#model+details{margin-top:.65em}
+@media(max-width:850px){.title span{display:none}main{width:96%}nav{overflow:auto;display:flex;scrollbar-width:thin;padding-bottom:.7em}button{flex:0 0 95px}.actions{font-size:12px;gap:1em}footer{font-size:12px}.main{padding:.75em .86em}}
+@media(max-width:420px){.secondary,.tech{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="title"><h1>ROMA</h1><span>The Flavian Amphitheatre</span></div>
+<div class="actions">
+<a href="ROMA.blend" class="secondary" download>Blender project</a>
+<!--PRINTS-->
+<a class="main" href="ROMA.mp4" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download MP4</a>
+</div>
+</header>
+<video id="film" playsinline controls preload="metadata" poster="Cover.jpg" src="ROMA.mp4" aria-label="Roma. A flight through the Colosseum in imperial Rome.">Open <a href="ROMA.mp4">the film</a>.</video>
+<footer><strong id="current">01 &nbsp; The valley</strong><span>40 seconds &nbsp; <span class="tech">· &nbsp;1080p &nbsp; · &nbsp;25 fps &nbsp; · &nbsp;</span>Stereo</span></footer>
+<nav aria-label="Jump to a scene"></nav>
+<!--CLAY-->
+<details>
+<summary>About the reconstruction and audio</summary>
+<p>Fly over Rome, follow the arches into the arena and watch a ceremonial procession cross the sand. The film imagines the Colosseum in its prime. The awning, colors, crowd, parade and surrounding city include artistic interpretation.</p>
+<p>The architecture, figures, props and surfaces were created for this scene. The Blender file contains the models, packed surface maps, animation and cameras. The final film includes a separate color grade and sound mix.</p>
+<p>Grigoriy Nuzhny’s <a href="https://mixkit.co/free-stock-music/tag/cinematic/">Epical Drums 05</a> accompanies recordings of wind, birds and crowds from Mixkit. The film has no dialogue. See <a href="Credits.md">credits and references</a>.</p>
+</details>
+</main>
+<script>
+const chapters=['The valley','The arches','The passage','Arena reveal','The standard','The procession','The awning','Overhead','Rome'];
+const cuts=[0,4.8,8,11.2,17.6,20.8,25.6,30.4,35.2,40];
+const vid=document.querySelector('#film'),nav=document.querySelector('nav'),current=document.querySelector('#current');
+const buttons=chapters.map((label,i)=>{
+ const b=document.createElement('button'),pic=document.createElement('b'),caption=document.createElement('span');
+ b.type='button'; b.title=label+' · '+cuts[i]+' s'; b.setAttribute('aria-label','Play '+b.title);
+ pic.style.backgroundPosition=((i%3)*50)+'% '+(Math.floor(i/3)*50)+'%';
+ caption.textContent=label;b.append(pic,caption);
+ b.addEventListener('click',()=>{vid.currentTime=cuts[i]+.005;vid.play().catch(()=>{});});
+ nav.appendChild(b);return b;
+});
+let last=-1;
+function refresh(){
+ const t=vid.currentTime||0;
+ let i=0;while(i<8 && t>=cuts[i+1])i++;
+ if(last!==i){
+   last=i;current.textContent='0'+(i+1)+'   /   '+chapters[i];
+   buttons.forEach((b,j)=>{b.setAttribute('aria-current',String(i===j));b.style.setProperty('--pct',0);});
+   if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,buttons[i].offsetLeft-nav.clientWidth*.44);
+ }
+ buttons[i].style.setProperty('--pct',Math.min(1,(t-cuts[i])/(cuts[i+1]-cuts[i])));
+}
+vid.addEventListener('timeupdate',refresh);vid.addEventListener('seeked',refresh);refresh();
+const comparison=document.querySelector('#compare');
+if(comparison){
+ const update=()=>comparison.parentElement.style.setProperty('--split',comparison.value+'%');
+ comparison.addEventListener('input',update);update();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+{
+  "name": "ROMA.mp4",
+  "sha256": "ef88bbc7f5e79a8722ca54eadd8e72339253e99c0474d22662b829bd77e70501",
+  "bytes": 128740417,
+  "atoms": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "seconds": 40.0,
+  "fps": 40,
+  "exposures": 1600,
+  "first": 1,
+  "last": 1600,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "video": "H.264 / Rec.709",
+  "pixel_format": "yuv420p",
+  "video_bitrate_bps": 25478874,
+  "pts_verified": 1600,
+  "keyframes": [
+    0,
+    80,
+    160,
+    192,
+    272,
+    320,
+    400,
+    480,
+    560,
+    640,
+    704,
+    784,
+    832,
+    912,
+    992,
+    1024,
+    1104,
+    1184,
+    1216,
+    1296,
+    1376,
+    1408,
+    1488,
+    1568
+  ],
+  "audio_bitrate_bps": 259545,
+  "audio": "AAC stereo 48 kHz",
+  "samples_per_frame": 1200,
+  "samples": 1920000,
+  "max_sample": 0.8130394220352173,
+  "section_sync": [
+    {
+      "frame": 1,
+      "lag_samples": 0,
+      "correlation": 0.99837
+    },
+    {
+      "frame": 193,
+      "lag_samples": 0,
+      "correlation": 0.999338
+    },
+    {
+      "frame": 321,
+      "lag_samples": 0,
+      "correlation": 0.999903
+    },
+    {
+      "frame": 449,
+      "lag_samples": 0,
+      "correlation": 0.999548
+    },
+    {
+      "frame": 705,
+      "lag_samples": 0,
+      "correlation": 0.999754
+    },
+    {
+      "frame": 833,
+      "lag_samples": 0,
+      "correlation": 0.999727
+    },
+    {
+      "frame": 1025,
+      "lag_samples": 0,
+      "correlation": 0.999486
+    },
+    {
+      "frame": 1217,
+      "lag_samples": 0,
+      "correlation": 0.999574
+    },
+    {
+      "frame": 1409,
+      "lag_samples": 0,
+      "correlation": 0.999605
+    },
+    {
+      "frame": 1585,
+      "lag_samples": 0,
+      "correlation": 0.999966
+    }
+  ],
+  "correlation_stereo": [
+    0.9994126309878254,
+    0.9995470706074352
+  ],
+  "native_blender_renders": 1600,
+  "graded_images": 1600
+}

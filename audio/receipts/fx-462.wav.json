@@ -1,0 +1,15 @@
+{
+  "title": "Huge crowd cheering victory",
+  "role": "ambience",
+  "align_ms": null,
+  "license": "https://mixkit.co/license/modal/sfxFree/",
+  "page": "https://mixkit.co/free-sound-effects/crowd/",
+  "audio": {
+    "codec_name": "pcm_s24le",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 10.059002,
+  "sha256": "f3866de3c920f3c9dd169dc12bd683c69075046822fe3d1f226786824cdfc36e",
+  "catalogue": "https://mixkit.co/free-sound-effects/crowd/"
+}

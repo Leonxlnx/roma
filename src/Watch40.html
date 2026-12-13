@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Das Kolosseum im kaiserzeitlichen Rom. Ein 40 Sekunden langer, frei rekonstruierter 3D-Film.">
+<title>ROMA · Das Kolosseum</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#f7ecd9;--dim:#b9ab98;--gold:#e7ad66;--line:#39342f;--canvas:#100f0e}
+body{margin:0;background:var(--canvas);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{width:min(94%,1560px,139vh);margin:auto;padding:clamp(16px,2.7vh,46px) 0 42px}
+header,.brand,.links,.save,.bar,.info,.key,.files{display:flex;align-items:center}
+header,.bar,.key{justify-content:space-between}
+header{margin-bottom:clamp(14px,2.2vh,34px);gap:10px}
+h1{font:400 clamp(27px,3vw,44px)/1 Georgia,serif;letter-spacing:.16em;margin:0}
+.brand span{border-left:1px solid #554737;padding-left:1.28em;letter-spacing:.01em;color:var(--dim);margin-left:.92em}
+.links{gap:1.6em;font-weight:550;font-size:14px}
+a{color:inherit;text-underline-offset:.32em;text-decoration-color:#8b7b63}
+a:hover,a:focus-visible,summary:hover{color:var(--gold);text-decoration-color:var(--gold)}
+.save{background:#f2dfbd;border-radius:4px;padding:.79em 1.17em;gap:.67em;text-decoration:none;color:#211912}
+.save:hover,.save:focus-visible{color:#000;background:#ffeac4}
+.save span{font-size:.87em;font-weight:500;opacity:.73;padding-left:.8em;border-left:1px solid #a48f72}
+svg{display:block;width:1.3em;height:1.3em;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.screen{position:relative;background:#080706}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+button{color:inherit;cursor:pointer;background:transparent;border:0;padding:0;font:inherit}
+#start{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(54px,8%,90px);aspect-ratio:1;border:1px solid #fff9e893;background:#15100b80;backdrop-filter:blur(8px);border-radius:100%;color:#fff7e6;transition:background .2s,color .2s}
+#start:hover,#start:focus-visible{color:#362114;background:#ffe9bffe}
+#start svg{width:37%;height:auto;fill:currentColor;stroke-width:.7;margin:0 29% 0 34%}
+#fail{position:absolute;inset:0;background:#14120fde;padding:6%;margin:0}
+.bar{margin:1em 0;gap:8px;color:var(--dim);font-size:clamp(12px,1vw,14px);font-variant-numeric:tabular-nums}
+.bar strong{color:var(--ink);font-weight:550}
+#part{color:var(--gold);letter-spacing:.08em;margin-right:.7em}
+.info span+span::before{content:'·';padding:0 .78em;color:#958672}
+nav{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));align-items:start;gap:6px;position:relative;scrollbar-color:#493c2b transparent}
+nav button{text-align:left;color:var(--dim);font-weight:500;min-width:0}
+nav span{display:block;padding:.62em 0 0;font-size:clamp(12px,.85vw,14px)}
+nav b{display:block;background-image:url('Scenes.jpg');background-size:300% 300%;position:relative;aspect-ratio:16/9;opacity:.61;transition:opacity .2s}
+nav b:after{content:'';position:absolute;inset:auto 0 0;height:3px;background:var(--gold);transform-origin:left;transform:scaleX(var(--progress,0))}
+nav button[aria-current=true],nav button:hover,nav button:focus-visible{color:var(--gold)}
+nav button[aria-current=true] b,nav button:hover b,nav button:focus-visible b{opacity:1}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+section{margin-top:clamp(20px,4vh,48px)}
+details{padding:1.16em 0;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+summary{cursor:pointer;color:var(--ink);width:fit-content}
+summary::marker{font-size:11px;color:var(--gold)}
+p{max-width:79ch}
+.files{gap:12px 25px;flex-wrap:wrap;margin:1.3em 0 .7em;color:var(--ink)}
+.slider{position:relative;display:block;margin-top:1.16em;overflow:hidden;--split:42%;aspect-ratio:16/9}
+.slider img{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;pointer-events:none}
+.slider .early{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.slider i{position:absolute;inset:0 auto 0 var(--split);background:#fffadc;box-shadow:0 0 10px #0006;width:2px;pointer-events:none}
+.slider i:after{content:'‹  ›';position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);white-space:pre;text-align:center;width:34px;background:#fffadc;color:#191510;border-radius:20px;box-shadow:0 1px 5px #0005;font:500 19px/34px Georgia,serif}
+.slider input{margin:0;cursor:ew-resize;opacity:0;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.slider:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+.key{margin-top:.8em;font-size:13px}
+@media(min-width:861px) and (min-height:701px){main{width:min(94%,1560px,calc(155vh - 238px));padding-top:2.2vh}header{margin-bottom:1.75vh}.bar{margin:.92em 0}}
+@media(min-width:861px) and (max-height:700px){main{width:min(92%,144vh);padding-top:12px}header{margin-bottom:12px}.bar{margin:.65em 0}h1{font-size:30px}.links{font-size:12px}}
+@media(max-width:860px){.brand span{display:none}main{width:95%}nav{overflow-x:auto;display:flex;scrollbar-width:thin;padding:4px 2px 9px}nav button{flex:0 0 109px}.links{font-size:13px;gap:1em}section{margin-top:13px}.save{padding:.75em .86em}nav button:focus-visible{outline-offset:0}}
+@media(max-width:620px){main{width:100%;padding-bottom:22px}header,.bar,section{margin-left:4%;margin-right:4%}nav{padding-left:4%;padding-right:4%}.links>a:not(.save),.save span{display:none}h1{font-size:25px}.info span+span::before{padding:0 .46em}details{font-size:13px}.links{font-size:12px}.save{min-height:42px}}
+@media(max-width:440px){.info .stereo{display:none}.bar{font-size:11px}nav button{flex-basis:94px}}
+@media(max-width:340px){.info .resolution{display:none}h1{font-size:22px}}
+@media(max-width:620px) and (orientation:portrait){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px 7px;overflow:visible}nav span{padding-top:.37em;font-size:clamp(11px,3vw,13px)}nav button:focus-visible{outline-offset:3px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><h1>ROMA</h1><span>Das Kolosseum</span></div>
+<div class="links">
+<a href="ROMA%20-%20Bilder.zip" download>Filmbilder</a>
+<!--HQ-LINK-->
+<a class="save" href="ROMA.mp4" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>MP4 herunterladen <span>__SIZE__ MB</span></a>
+</div>
+</header>
+<div class="screen">
+<video id="film" playsinline controls preload="metadata" poster="Cover.jpg" src="ROMA.mp4" aria-label="Ein Flug durch das Kolosseum im kaiserzeitlichen Rom. Musik und Geräusche ohne Dialog."><a href="ROMA.mp4">Film öffnen</a></video>
+<button type="button" id="start" aria-label="Film mit Ton abspielen" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 3L28 16 5 29Z"/></svg></button>
+<p id="fail" hidden>Der Browser konnte den Film nicht laden. <a href="ROMA.mp4" download>MP4 direkt herunterladen</a></p>
+</div>
+<div class="bar"><strong><span id="part">01</span><span id="current">Rom am Morgen</span></strong>
+<div class="info"><span>40 s</span><span class="resolution">1080p</span><span>40 fps</span><span class="stereo">Stereo</span></div></div>
+<nav aria-label="Zu einer Szene springen"></nav>
+<section>
+<!--PROCESS-->
+<details>
+<summary>Modell, Musik und Quellen</summary>
+<p>Der Film zeigt, wie ein Festzug im antiken Rom ausgesehen haben könnte. Die Häuser, die Bemalung, das Sonnensegel und der Ablauf sind frei rekonstruiert.</p>
+<p>Alle Modelle, Materialien und Bewegungen sind eigens für diesen Film entstanden. In der Arena sitzen 26.947 Zuschauer. In den Straßen ringsum stehen 2.660 Häuser. Blender hat die 1.600 Bilder einzeln berechnet. Farbe und Ton kamen danach dazu.</p>
+<p>Die Musik ist <a href="https://mixkit.co/free-stock-music/tag/cinematic/" target="_blank" rel="noopener">Epical Drums 05</a> von Grigoriy Nuzhny. Die Aufnahmen von Publikum, Wind und Vogelflügeln stammen ebenfalls von Mixkit.</p>
+<div class="files">
+<!--HQ-LINK-->
+<a href="ROMA%20-%20Bilder.zip" download>Vier Filmbilder</a>
+<a href="Credits.md">Quellen und Credits</a>
+<a href="ROMA%20source.zip" download>Quellcode</a>
+</div>
+</details>
+<!--BLEND-->
+<details>
+<summary>In Blender öffnen</summary>
+<p>Die Laptop-Fassung zeigt im Editor vereinfachte Häuser, Statuen und Bäume. Beim Rendern erscheinen alle Details. Beide Fassungen enthalten die neun Kameras und alle Animationen bei 40 fps. Für das Video mit Farbkorrektur und Ton kannst du oben die MP4 herunterladen.</p>
+<div class="files">
+<a href="ROMA%2040fps%20-%20Laptop.blend" download>Blender für den Laptop</a>
+<a href="ROMA%2040fps.blend" download>Blender mit allen Details im Editor</a>
+</div>
+</details>
+<!--END-BLEND-->
+</section>
+</main>
+<script>
+const chapters=['Rom am Morgen','Die Fassade','Durchgang','Die Arena','Die Standarte','Festzug','Sonnensegel','Von oben','Rom am Abend'];
+const cuts=[0,4.8,8,11.2,17.6,20.8,25.6,30.4,35.2,40];
+const byId=id=>document.getElementById(id);
+const vid=byId('film'),nav=document.querySelector('nav'),current=byId('current'),part=byId('part'),start=byId('start');
+function failure(){start.hidden=true;byId('fail').hidden=false}
+vid.addEventListener('error',failure);
+if(vid.error)failure();
+else if(vid.paused&&vid.currentTime===0)start.hidden=false;
+function play(at){
+ if(typeof at==='number')vid.currentTime=at;
+ vid.play().catch(e=>{if(e.name==='NotSupportedError')failure();else if(vid.paused)start.hidden=false});
+}
+start.addEventListener('click',()=>play());
+vid.addEventListener('play',()=>{start.hidden=true});
+vid.addEventListener('seeked',()=>{if(vid.currentTime>0)start.hidden=true});
+const buttons=chapters.map((label,i)=>{
+ const b=document.createElement('button'),pic=document.createElement('b'),caption=document.createElement('span');
+ b.type='button'; b.title=label+' · '+String(cuts[i]).replace('.',',')+' s'; b.setAttribute('aria-label','Abspielen ab '+b.title);
+ pic.style.backgroundPosition=((i%3)*50)+'% '+(Math.floor(i/3)*50)+'%';
+ caption.textContent=i===0?'Morgenlicht':i===8?'Abendlicht':label;b.append(pic,caption);
+ b.addEventListener('click',()=>play(cuts[i]+.003));
+ nav.appendChild(b);return b;
+});
+let last=-1;
+function refresh(){
+ const t=vid.currentTime||0;
+ let i=0;while(i<8 && t>=cuts[i+1])i++;
+ if(last!==i){
+   last=i;part.textContent='0'+(i+1);current.textContent=chapters[i];
+   buttons.forEach((b,j)=>{b.setAttribute('aria-current',String(i===j));b.style.setProperty('--progress',0)});
+   if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,buttons[i].offsetLeft+(buttons[i].offsetWidth-nav.clientWidth)*.5);
+ }
+ buttons[i].style.setProperty('--progress',Math.min(1,(t-cuts[i])/(cuts[i+1]-cuts[i])));
+}
+for(const type of ['timeupdate','seeking','seeked','ended','loadedmetadata'])vid.addEventListener(type,refresh);
+refresh();
+const comparison=byId('compare');
+if(comparison){
+ const update=()=>comparison.parentElement.style.setProperty('--split',comparison.value+'%');
+ comparison.addEventListener('input',update);update();
+}
+</script>
+</body>
+</html>
